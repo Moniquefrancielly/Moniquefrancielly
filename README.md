@@ -1,11 +1,9 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=acena&altura=300&color=color=0:b4befe,40:b4befe,100:fbcfe8&text=M%20O%20N%20I%20Q%20U%20E&section=cabeçalho&reversal=true&fontColor=ffffff&desc=Computador%20Ciências%20Student&descAlign=69&descAlignY=68&animation=scaleIn&descSize=17&fontSize=80&strokeWidth=4&fontAlignY=45" />
+  <img src="https://capsule-render.vercel.app/api?type=acena&altura=300&color=0:b4befe,40:b4befe,100:fbcfe8&text=M%20O%20N%20I%20Q%20U%20E&section=cabeçalho&reversal=true&fontColor=ffffff&desc=Computador%20Ciências%20Student&descAlign=69&descAlignY=68&animation=scaleIn&descSize=17&fontSize=80&strokeWidth=4&fontAlignY=45" />
 
   <br>
 
-  <img src="<p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=7F5AF0&center=true&vCenter=true&width=500&lines=Bem-vindo+ao+meu+perfil!+👋🏻+💜;👩🏻‍💻+✨+💡+👩🏻‍🎓+🥰;" />
-</p>" />
 </p>
 
 
