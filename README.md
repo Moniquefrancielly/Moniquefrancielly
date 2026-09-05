@@ -8,11 +8,12 @@
 
 
 # Sobre Monique Francielly
-* Estudante de Ciência da Computação - 5° período
+* Estudante de Ciência da Computação - 6° período
 * Aprimorando conhecimentos em:
-  * Desenvolvimento prático com automação e web scraping (Playwright)
-  * Estrutura e Modelagem de Dados
+  * Análise e Modelagem de Dados
+  * Automação N8N
 * Experiência com Engenharia de Software: levantamento de requisitos, documentação e organização de projetos
+* Desenvolvimento Backend
 * Manipulação e integração de dados (JSON e APIs)
 * Interesse em boas práticas de código (Clean Code, DRY, SOLID)
 
