@@ -7,7 +7,7 @@
 </p>
 
 
-# Sobre Monique Francielly
+# Sobre Monique Francielly 
 * Estudante de Ciência da Computação - 7° período
 * Aprimorando conhecimentos em:
   * LLMs, Deep Learning e Machine Learning
@@ -22,6 +22,8 @@
 
 
 <div align="center">
+
+
 
 <h3>💻 Linguagens de Programação</h3>
 
@@ -62,3 +64,6 @@
 </div>
 
 
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:7F5AF0,50:A78BFA,100:F9A8D4&section=footer" width="100%" />
+</p>
